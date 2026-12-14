@@ -7,6 +7,10 @@
 
 El joc utilitza la geolocalització per mostrar els carrers i les places en un mapa digital, on també apareixen elements del videojoc. A més, incorpora la realitat augmentada, que permet veure els **Pokémon** a través de la càmera del mòbil com si estiguessin al nostre entorn.
 
+![Pokémon GO i realitat augmentada](imatges/pokemon-go-realitat-augmentada.jpg)
+
+Font: [Nintendo](https://www.nintendo.com/eu/media/images/08_content_images/games_6/smart_device_2/smartdevice_pokemongo_2/CI7_SmartDevice_PokemonGo_Encounter1_CMM_big.jpg).
+
 ## 2. Mitjans i tècniques que combina
 
 Un dels aspectes més interessants de **Pokémon GO** és com combina diferents tecnologies. Per una banda, tenim el mapa digital, que mostra els carrers i les places. Per l'altra, la geolocalització permet situar el jugador en aquests espais i fer que els seus moviments tinguin un efecte dins del joc.
@@ -14,6 +18,10 @@ Un dels aspectes més interessants de **Pokémon GO** és com combina diferents 
 També hi trobem elements típics dels videojocs, com capturar **Pokémon**, combatre en gimnasos, participar en incursions i intercanviar criatures amb altres jugadors.
 
 Una altra mecànica que em sembla interessant és la dels ous, que necessiten que el jugador camini una determinada distància per poder eclosionar. D'aquesta manera, caminar deixa de ser només una activitat del dia a dia i passa a formar part del mateix joc.
+
+![Jugabilitat de Pokémon GO](imatges/pokemon-go-jugabilitat.png)
+
+Font: [Niantic](https://d2duuy9yo5pldo.cloudfront.net/niantic/11707303-6edd-4661-98c8-2fefbb38fe31).
 
 ## 3. Hibridació segons Manovich
 
@@ -30,6 +38,10 @@ Aquesta relació entre el joc i l'espai real també és un dels aspectes que est
 **Pokémon GO** també canvia la manera de relacionar-nos amb els espais públics. **Evans i Saker (2019)** estudien com aquest tipus de videojoc connecta el món físic amb el digital i com pot influir en la mobilitat i les relacions entre els jugadors.
 
 En el meu cas, recordo que era habitual quedar amb els amics per anar a buscar **Pokémon**, participar en esdeveniments o combatre en gimnasos situats en places conegudes de **Solsona**. Fins i tot teníem un grup amb jugadors de tot el poble per organitzar aquestes trobades. També passava que coneixíem gent nova que s'apropava en veure les activitats del joc.
+
+![Persones jugant a Pokémon GO](imatges/pokemon-go-gent.jpg)
+
+Font: [Google](https://lh3.googleusercontent.com/hQmVU0ONgeyiSaB4IiZjty2md6y2EH6AolPgqfCBvAhirOfNTGK5ppIHJ5QaCGteeEFFjtNKcW84msEeHrh_oMkHGXE0O4tRvwS99i4anPDChA=s0-e365).
 
 ## 5. Reflexió final
 
