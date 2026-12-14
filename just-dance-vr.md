@@ -11,6 +11,10 @@ La versió **VR** canvia aquesta manera de jugar. En lloc de mirar una pantalla 
 
 Tot i que no he provat personalment aquesta versió de realitat virtual, em sembla interessant veure com ha evolucionat el joc respecte de les versions tradicionals que sí que havia jugat.
 
+![Jugabilitat de Just Dance VR](imatges/just-dance-vr-jugabilitat.webp)
+
+Font: [SideQuest](https://cdn.sidequestvr.com/file/2979133/39031467_1133284981235526_7157341157232235707_n.webp?size=1000).
+
 ## 2. Mitjans i tècniques que combina
 
 Aquest videojoc combina diferents elements. Per una banda, manté la música, les coreografies i la puntuació pròpies dels videojocs de ball. Per l'altra, incorpora la realitat virtual, els escenaris en **3D** de **360 graus** i un sistema que segueix els moviments de les dues mans per calcular la puntuació.
@@ -20,6 +24,10 @@ També té una part social amb **Dancity**, un espai virtual on els jugadors pod
 El joc inclou 25 cançons, cadascuna amb el seu propi escenari i ambient visual, que envolta el jugador mentre segueix les coreografies (**Ubisoft, 2024**).
 
 Per tant, no es tracta només d'escoltar música i seguir uns passos, sinó que el joc també permet moure's per diferents espais virtuals, competir i relacionar-se amb altres jugadors.
+
+![Escenaris de Just Dance VR](imatges/just-dance-vr-escenari,jpg.jpeg)
+
+Font: [Real o Virtual](https://www.realovirtual.com/files/images/25001-26000/25101/666777a09d451.jpeg).
 
 ## 3. Hibridació segons Manovich
 
@@ -34,6 +42,10 @@ També canvia la manera d'interactuar amb el videojoc. En les versions antigues 
 Un dels aspectes que més em crida l'atenció és la possibilitat de connectar-se virtualment amb persones que potser no coneixes i compartir una activitat divertida amb elles. D'aquesta manera, pots ballar i relacionar-te amb altres jugadors encara que no estigueu físicament al mateix lloc.
 
 Això em recorda les partides de les versions tradicionals, quan quedàvem amb els amics per ballar i competir per aconseguir la millor puntuació. La diferència és que ara també es poden crear trobades i festes dins d'un espai virtual. Tal com explica l'anàlisi de **VidaExtra (2024)**, el joc busca oferir una experiència semblant a una festa on pots compartir la música amb amics i altres persones.
+
+![Experiència social a Just Dance VR](imatges/just-dance-vr-experiencia.webp)
+
+Font: [VRDB](https://static2.vrdb.app/images/e784ab5f-d0ab-4b28-974f-031ed421e044.webp).
 
 ## 5. Reflexió final
 
