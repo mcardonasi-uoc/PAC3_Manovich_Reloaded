@@ -19,3 +19,7 @@ Els dos casos seleccionats són:
 ## Referència teòrica principal
 
 Manovich, L. (2013). El software toma el mando. Editorial UOC.
+
+## Llicència
+
+Aquest treball es comparteix sota la llicència Creative Commons Reconeixement-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
